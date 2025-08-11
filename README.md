@@ -1,6 +1,8 @@
 # Trained Agent using DQN RL method
 Agent simulates a walkthrough of a soldier spawned at a random place who needs to efficiently reach their destination without being spotted by other soldiers on a watch. The positions of the watch towers are known in advance.
 
+The environment is a 10x10 grid. The soldier always starts at a random position on the left side.
+
 # DQN RL method
 DQN is a value based method that uses Q-Learning method but instead of a table it utilizes deep neural network.
 
